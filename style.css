@@ -1,0 +1,296 @@
+/* ==============================
+   MINI SOCIAL MEDIA APP
+   Professional UI
+============================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#eef2ff;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    width:100%;
+    background:linear-gradient(90deg,#5b5fe9,#7d63ff);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 60px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.logo{
+    color:white;
+    font-size:34px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:17px;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ffe082;
+}
+
+/* ================= CONTAINER ================= */
+
+.container{
+    width:100%;
+    max-width:700px;
+    margin:40px auto;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.hero h1{
+    color:#333;
+    font-size:45px;
+    font-weight:700;
+}
+
+.hero p{
+    color:#666;
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* ================= POST CARD ================= */
+
+.card{
+    background:#fff;
+    border-radius:18px;
+    overflow:hidden;
+    margin-bottom:35px;
+    box-shadow:0 8px 25px rgba(0,0,0,.12);
+}
+
+/* ================= HEADER ================= */
+
+.post-header{
+    display:flex;
+    align-items:center;
+    padding:18px;
+}
+
+.avatar{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:#6C63FF;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    margin-right:12px;
+}
+
+.username{
+    font-size:18px;
+    font-weight:600;
+    color:#333;
+}
+
+/* ================= IMAGE ================= */
+
+
+.card img{
+    width:100%;
+    max-height:500px;
+    object-fit:contain;
+    background:#f5f5f5;
+    display:block;
+}
+
+/* ================= CAPTION ================= */
+
+.caption{
+    padding:18px;
+    font-size:17px;
+    color:#444;
+}
+
+/* ================= ACTION BUTTONS ================= */
+
+.actions{
+    display:flex;
+    gap:15px;
+    padding:0 18px 18px;
+}
+
+.actions a{
+    flex:1;
+    text-decoration:none;
+}
+
+.actions button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#6C63FF;
+    color:white;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.actions button:hover{
+    background:#5449f0;
+}
+
+/* ================= LIKE COUNT ================= */
+
+.likes{
+    padding:0 18px 18px;
+    font-weight:600;
+    color:#444;
+}
+
+/* ================= COMMENT BOX ================= */
+
+.comment-box{
+    padding:0 18px 20px;
+}
+
+.comment-box input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    margin-bottom:12px;
+}
+
+.comment-box input:focus{
+    outline:none;
+    border-color:#6C63FF;
+}
+
+.comment-box button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#6C63FF;
+    color:white;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.comment-box button:hover{
+    background:#5449f0;
+}
+
+/* ================= COMMENTS ================= */
+
+.comments{
+    padding:0 18px 20px;
+}
+
+.comments p{
+    background:#f5f5ff;
+    border-radius:10px;
+    padding:10px;
+    margin-bottom:10px;
+}
+
+/* ================= FORM PAGE ================= */
+
+.form-card{
+    width:450px;
+    margin:60px auto;
+    background:white;
+    border-radius:18px;
+    padding:35px;
+    box-shadow:0 8px 25px rgba(0,0,0,.15);
+}
+
+.form-card h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.form-card input,
+.form-card textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:10px;
+}
+
+.form-card button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#6C63FF;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+        padding:20px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .container{
+        width:95%;
+    }
+
+    .card img{
+        height:260px;
+    }
+
+    .hero h1{
+        font-size:35px;
+    }
+
+    .form-card{
+        width:95%;
+    }
+
+}
